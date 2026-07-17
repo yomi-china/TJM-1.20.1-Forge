@@ -1,0 +1,22 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "ziyue.tjmetro.mixin",
+	"compatibilityLevel": "JAVA_16",
+	"mixins": [
+		"ClientDataMixin",
+		"CustomResourcesMixin",
+		"FallingBlockMixin",
+		"FinishInitializationMixin",
+		"PacketTrainDataGuiClientMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"client": [
+		"ConfigScreenMixin",
+		"RailwaySignScreenMixin",
+		"RenderRailwaySignMixin"
+	],
+	"refmap": "tjmetro-refmap.json"
+}
